@@ -1,0 +1,43 @@
+{
+    "duration": 1.5,
+    "section1": {
+        "heading": "Any test",
+        "items": [
+            "UI Test",
+            "API Test",
+            "Unit Test"
+        ]
+    },
+    "section2": [
+        {
+            "text": "Test",
+            "icon": "settings"
+        },
+        {
+            "text": "Logs",
+            "icon": "settings"
+        },
+        {
+            "text": "Git",
+            "icon": "settings"
+        },
+        {
+            "text": "Build",
+            "icon": "settings"
+        }
+    ],
+    "section3": [
+        {
+            "text": "Debug",
+            "icon": "bug"
+        },
+        {
+            "text": "Monitor",
+            "icon": "microscope"
+        },
+        {
+            "text": "Optimize",
+            "icon": "settings"
+        }
+    ]
+}
